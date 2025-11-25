@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiAiBlazorLab.Tests", "ApiAiBlazorLab.Tests.csproj", "{2466B1F7-F978-4FBD-8514-943751AB1F7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIAiBlazorLab", "..\..\APIAiBlazorLab\APIAiBlazorLab\APIAiBlazorLab.csproj", "{567C7BA4-F4B4-5CB2-8A55-CB8906D2BD6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2466B1F7-F978-4FBD-8514-943751AB1F7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2466B1F7-F978-4FBD-8514-943751AB1F7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2466B1F7-F978-4FBD-8514-943751AB1F7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2466B1F7-F978-4FBD-8514-943751AB1F7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{567C7BA4-F4B4-5CB2-8A55-CB8906D2BD6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{567C7BA4-F4B4-5CB2-8A55-CB8906D2BD6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{567C7BA4-F4B4-5CB2-8A55-CB8906D2BD6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{567C7BA4-F4B4-5CB2-8A55-CB8906D2BD6A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B70C91AE-4069-459E-A7CF-BE0905851971}
+	EndGlobalSection
+EndGlobal
